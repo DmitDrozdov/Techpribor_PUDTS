@@ -1,0 +1,879 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+//#pragma file_not_in_maxplusii_format
+(header "graphic" (version "1.3"))
+(pin
+	(input)
+	(rect 304 496 472 512)
+	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
+	(text "RXA1" (rect 5 0 32 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 92 12)(pt 117 12)(line_width 1))
+		(line (pt 92 4)(pt 117 4)(line_width 1))
+		(line (pt 121 8)(pt 168 8)(line_width 1))
+		(line (pt 92 12)(pt 92 4)(line_width 1))
+		(line (pt 117 4)(pt 121 8)(line_width 1))
+		(line (pt 117 12)(pt 121 8)(line_width 1))
+	)
+	(text "VCC" (rect 136 7 156 17)(font "Arial" (font_size 6)))
+	(annotation_block (location)(rect 256 512 304 528))
+)
+(pin
+	(input)
+	(rect 304 512 472 528)
+	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
+	(text "RXB1" (rect 5 0 32 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 92 12)(pt 117 12)(line_width 1))
+		(line (pt 92 4)(pt 117 4)(line_width 1))
+		(line (pt 121 8)(pt 168 8)(line_width 1))
+		(line (pt 92 12)(pt 92 4)(line_width 1))
+		(line (pt 117 4)(pt 121 8)(line_width 1))
+		(line (pt 117 12)(pt 121 8)(line_width 1))
+	)
+	(text "VCC" (rect 136 7 156 17)(font "Arial" (font_size 6)))
+	(annotation_block (location)(rect 256 528 304 544))
+)
+(pin
+	(input)
+	(rect 304 664 472 680)
+	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
+	(text "RXA2" (rect 5 0 32 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 92 12)(pt 117 12)(line_width 1))
+		(line (pt 92 4)(pt 117 4)(line_width 1))
+		(line (pt 121 8)(pt 168 8)(line_width 1))
+		(line (pt 92 12)(pt 92 4)(line_width 1))
+		(line (pt 117 4)(pt 121 8)(line_width 1))
+		(line (pt 117 12)(pt 121 8)(line_width 1))
+	)
+	(text "VCC" (rect 136 7 156 17)(font "Arial" (font_size 6)))
+	(annotation_block (location)(rect 256 680 304 696))
+)
+(pin
+	(input)
+	(rect 304 680 472 696)
+	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
+	(text "RXB2" (rect 5 0 32 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 92 12)(pt 117 12)(line_width 1))
+		(line (pt 92 4)(pt 117 4)(line_width 1))
+		(line (pt 121 8)(pt 168 8)(line_width 1))
+		(line (pt 92 12)(pt 92 4)(line_width 1))
+		(line (pt 117 4)(pt 121 8)(line_width 1))
+		(line (pt 117 12)(pt 121 8)(line_width 1))
+	)
+	(text "VCC" (rect 136 7 156 17)(font "Arial" (font_size 6)))
+	(annotation_block (location)(rect 256 696 304 712))
+)
+(pin
+	(input)
+	(rect 296 376 464 392)
+	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
+	(text "FP_CLOCK" (rect 5 0 62 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 92 12)(pt 117 12)(line_width 1))
+		(line (pt 92 4)(pt 117 4)(line_width 1))
+		(line (pt 121 8)(pt 168 8)(line_width 1))
+		(line (pt 92 12)(pt 92 4)(line_width 1))
+		(line (pt 117 4)(pt 121 8)(line_width 1))
+		(line (pt 117 12)(pt 121 8)(line_width 1))
+	)
+	(text "VCC" (rect 136 7 156 17)(font "Arial" (font_size 6)))
+	(annotation_block (location)(rect 248 392 296 408))
+)
+(pin
+	(input)
+	(rect 328 48 496 64)
+	(text "INPUT" (rect 133 0 161 10)(font "Arial" (font_size 6)))
+	(text "ISPR" (rect 5 0 30 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 92 12)(pt 117 12)(line_width 1))
+		(line (pt 92 4)(pt 117 4)(line_width 1))
+		(line (pt 121 8)(pt 168 8)(line_width 1))
+		(line (pt 92 12)(pt 92 4)(line_width 1))
+		(line (pt 117 4)(pt 121 8)(line_width 1))
+		(line (pt 117 12)(pt 121 8)(line_width 1))
+	)
+	(text "VCC" (rect 136 7 156 17)(font "Arial" (font_size 6)))
+	(annotation_block (location)(rect 280 64 328 80))
+)
+(pin
+	(output)
+	(rect 824 240 1000 256)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "ARINC_TEST_A" (rect 90 0 170 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8)(line_width 1))
+		(line (pt 52 4)(pt 78 4)(line_width 1))
+		(line (pt 52 12)(pt 78 12)(line_width 1))
+		(line (pt 52 12)(pt 52 4)(line_width 1))
+		(line (pt 78 4)(pt 82 8)(line_width 1))
+		(line (pt 82 8)(pt 78 12)(line_width 1))
+		(line (pt 78 12)(pt 82 8)(line_width 1))
+	)
+	(annotation_block (location)(rect 1024 216 1064 232))
+)
+(pin
+	(output)
+	(rect 824 256 1000 272)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "ARINC_TEST_B" (rect 90 0 170 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8)(line_width 1))
+		(line (pt 52 4)(pt 78 4)(line_width 1))
+		(line (pt 52 12)(pt 78 12)(line_width 1))
+		(line (pt 52 12)(pt 52 4)(line_width 1))
+		(line (pt 78 4)(pt 82 8)(line_width 1))
+		(line (pt 82 8)(pt 78 12)(line_width 1))
+		(line (pt 78 12)(pt 82 8)(line_width 1))
+	)
+	(annotation_block (location)(rect 1024 256 1064 272))
+)
+(pin
+	(output)
+	(rect 1456 472 1632 488)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "SPI_MISO" (rect 90 0 140 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8)(line_width 1))
+		(line (pt 52 4)(pt 78 4)(line_width 1))
+		(line (pt 52 12)(pt 78 12)(line_width 1))
+		(line (pt 52 12)(pt 52 4)(line_width 1))
+		(line (pt 78 4)(pt 82 8)(line_width 1))
+		(line (pt 82 8)(pt 78 12)(line_width 1))
+		(line (pt 78 12)(pt 82 8)(line_width 1))
+	)
+	(annotation_block (location)(rect 1632 488 1688 504))
+)
+(pin
+	(output)
+	(rect 1456 456 1632 472)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "SPI_SCK0" (rect 90 0 141 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8)(line_width 1))
+		(line (pt 52 4)(pt 78 4)(line_width 1))
+		(line (pt 52 12)(pt 78 12)(line_width 1))
+		(line (pt 52 12)(pt 52 4)(line_width 1))
+		(line (pt 78 4)(pt 82 8)(line_width 1))
+		(line (pt 82 8)(pt 78 12)(line_width 1))
+		(line (pt 78 12)(pt 82 8)(line_width 1))
+	)
+	(annotation_block (location)(rect 1632 472 1688 488))
+)
+(pin
+	(output)
+	(rect 824 168 1000 184)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "WD_WR1" (rect 90 0 139 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8)(line_width 1))
+		(line (pt 52 4)(pt 78 4)(line_width 1))
+		(line (pt 52 12)(pt 78 12)(line_width 1))
+		(line (pt 52 12)(pt 52 4)(line_width 1))
+		(line (pt 78 4)(pt 82 8)(line_width 1))
+		(line (pt 82 8)(pt 78 12)(line_width 1))
+		(line (pt 78 12)(pt 82 8)(line_width 1))
+	)
+	(annotation_block (location)(rect 1024 144 1080 160))
+)
+(symbol
+	(rect 480 752 512 784)
+	(text "GND" (rect 8 16 29 26)(font "Arial" (font_size 6)))
+	(text "inst2" (rect 3 21 26 33)(font "Arial" )(invisible))
+	(port
+		(pt 16 0)
+		(output)
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(line (pt 16 8)(pt 16 0)(line_width 1))
+	)
+	(drawing
+		(line (pt 8 8)(pt 16 16)(line_width 1))
+		(line (pt 16 16)(pt 24 8)(line_width 1))
+		(line (pt 8 8)(pt 24 8)(line_width 1))
+	)
+)
+(symbol
+	(rect 504 128 536 144)
+	(text "VCC" (rect 7 0 27 10)(font "Arial" (font_size 6)))
+	(text "inst3" (rect 3 5 26 17)(font "Arial" )(invisible))
+	(port
+		(pt 16 16)
+		(output)
+		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
+		(line (pt 16 16)(pt 16 8)(line_width 1))
+	)
+	(drawing
+		(line (pt 8 8)(pt 24 8)(line_width 1))
+	)
+)
+(symbol
+	(rect 608 216 752 344)
+	(text "ARINC429_RX_test" (rect 5 0 102 12)(font "Arial" ))
+	(text "rx_test_inst" (rect 8 112 65 124)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "Reset" (rect 0 0 29 12)(font "Arial" ))
+		(text "Reset" (rect 21 27 50 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "SoftReset" (rect 0 0 50 12)(font "Arial" ))
+		(text "SoftReset" (rect 21 43 71 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 1))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "Clock" (rect 0 0 28 12)(font "Arial" ))
+		(text "Clock" (rect 21 59 49 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "Start" (rect 0 0 23 12)(font "Arial" ))
+		(text "Start" (rect 21 75 44 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80)(line_width 1))
+	)
+	(port
+		(pt 144 32)
+		(output)
+		(text "posLine" (rect 0 0 37 12)(font "Arial" ))
+		(text "posLine" (rect 86 27 123 39)(font "Arial" ))
+		(line (pt 144 32)(pt 128 32)(line_width 1))
+	)
+	(port
+		(pt 144 48)
+		(output)
+		(text "negLine" (rect 0 0 37 12)(font "Arial" ))
+		(text "negLine" (rect 86 43 123 55)(font "Arial" ))
+		(line (pt 144 48)(pt 128 48)(line_width 1))
+	)
+	(drawing
+		(rectangle (rect 16 16 128 112)(line_width 1))
+	)
+)
+(symbol
+	(rect 576 392 792 552)
+	(text "PUDTS_ARINC429_RX" (rect 5 0 120 12)(font "Arial" ))
+	(text "rx1_inst" (rect 8 144 46 156)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "Reset" (rect 0 0 29 12)(font "Arial" ))
+		(text "Reset" (rect 21 27 50 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "Clock" (rect 0 0 28 12)(font "Arial" ))
+		(text "Clock" (rect 21 43 49 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 1))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "SoftReset" (rect 0 0 50 12)(font "Arial" ))
+		(text "SoftReset" (rect 21 59 71 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "Enable_i" (rect 0 0 41 12)(font "Arial" ))
+		(text "Enable_i" (rect 21 75 62 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80)(line_width 1))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "Test_i" (rect 0 0 29 12)(font "Arial" ))
+		(text "Test_i" (rect 21 91 50 103)(font "Arial" ))
+		(line (pt 0 96)(pt 16 96)(line_width 1))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "posLine" (rect 0 0 37 12)(font "Arial" ))
+		(text "posLine" (rect 21 107 58 119)(font "Arial" ))
+		(line (pt 0 112)(pt 16 112)(line_width 1))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "negLine" (rect 0 0 37 12)(font "Arial" ))
+		(text "negLine" (rect 21 123 58 135)(font "Arial" ))
+		(line (pt 0 128)(pt 16 128)(line_width 1))
+	)
+	(port
+		(pt 216 32)
+		(output)
+		(text "Testing_o" (rect 0 0 47 12)(font "Arial" ))
+		(text "Testing_o" (rect 148 27 195 39)(font "Arial" ))
+		(line (pt 216 32)(pt 200 32)(line_width 1))
+	)
+	(port
+		(pt 216 48)
+		(output)
+		(text "OK_o" (rect 0 0 27 12)(font "Arial" ))
+		(text "OK_o" (rect 168 43 195 55)(font "Arial" ))
+		(line (pt 216 48)(pt 200 48)(line_width 1))
+	)
+	(port
+		(pt 216 64)
+		(output)
+		(text "ARINC_Data_o[31..0]" (rect 0 0 108 12)(font "Arial" ))
+		(text "ARINC_Data_o[31..0]" (rect 87 59 195 71)(font "Arial" ))
+		(line (pt 216 64)(pt 200 64)(line_width 3))
+	)
+	(port
+		(pt 216 80)
+		(output)
+		(text "ARINC_Data_Valid_o" (rect 0 0 106 12)(font "Arial" ))
+		(text "ARINC_Data_Valid_o" (rect 89 75 195 87)(font "Arial" ))
+		(line (pt 216 80)(pt 200 80)(line_width 1))
+	)
+	(drawing
+		(rectangle (rect 16 16 200 144)(line_width 1))
+	)
+)
+(symbol
+	(rect 576 560 792 720)
+	(text "PUDTS_ARINC429_RX" (rect 5 0 120 12)(font "Arial" ))
+	(text "rx2_inst" (rect 8 144 46 156)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "Reset" (rect 0 0 29 12)(font "Arial" ))
+		(text "Reset" (rect 21 27 50 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "Clock" (rect 0 0 28 12)(font "Arial" ))
+		(text "Clock" (rect 21 43 49 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 1))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "SoftReset" (rect 0 0 50 12)(font "Arial" ))
+		(text "SoftReset" (rect 21 59 71 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "Enable_i" (rect 0 0 41 12)(font "Arial" ))
+		(text "Enable_i" (rect 21 75 62 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80)(line_width 1))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "Test_i" (rect 0 0 29 12)(font "Arial" ))
+		(text "Test_i" (rect 21 91 50 103)(font "Arial" ))
+		(line (pt 0 96)(pt 16 96)(line_width 1))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "posLine" (rect 0 0 37 12)(font "Arial" ))
+		(text "posLine" (rect 21 107 58 119)(font "Arial" ))
+		(line (pt 0 112)(pt 16 112)(line_width 1))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "negLine" (rect 0 0 37 12)(font "Arial" ))
+		(text "negLine" (rect 21 123 58 135)(font "Arial" ))
+		(line (pt 0 128)(pt 16 128)(line_width 1))
+	)
+	(port
+		(pt 216 32)
+		(output)
+		(text "Testing_o" (rect 0 0 47 12)(font "Arial" ))
+		(text "Testing_o" (rect 148 27 195 39)(font "Arial" ))
+		(line (pt 216 32)(pt 200 32)(line_width 1))
+	)
+	(port
+		(pt 216 48)
+		(output)
+		(text "OK_o" (rect 0 0 27 12)(font "Arial" ))
+		(text "OK_o" (rect 168 43 195 55)(font "Arial" ))
+		(line (pt 216 48)(pt 200 48)(line_width 1))
+	)
+	(port
+		(pt 216 64)
+		(output)
+		(text "ARINC_Data_o[31..0]" (rect 0 0 108 12)(font "Arial" ))
+		(text "ARINC_Data_o[31..0]" (rect 87 59 195 71)(font "Arial" ))
+		(line (pt 216 64)(pt 200 64)(line_width 3))
+	)
+	(port
+		(pt 216 80)
+		(output)
+		(text "ARINC_Data_Valid_o" (rect 0 0 106 12)(font "Arial" ))
+		(text "ARINC_Data_Valid_o" (rect 89 75 195 87)(font "Arial" ))
+		(line (pt 216 80)(pt 200 80)(line_width 1))
+	)
+	(drawing
+		(rectangle (rect 16 16 200 144)(line_width 1))
+	)
+)
+(symbol
+	(rect 1024 416 1296 640)
+	(text "PUDTS_ARINC_LOGIC" (rect 5 0 123 12)(font "Arial" ))
+	(text "arinc_logic_inst" (rect 8 208 83 220)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "Reset_i" (rect 0 0 37 12)(font "Arial" ))
+		(text "Reset_i" (rect 21 27 58 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "Clock_i" (rect 0 0 36 12)(font "Arial" ))
+		(text "Clock_i" (rect 21 43 57 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 1))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "ARINC1_TESTING_i" (rect 0 0 101 12)(font "Arial" ))
+		(text "ARINC1_TESTING_i" (rect 21 59 122 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "ARINC1_OK_i" (rect 0 0 70 12)(font "Arial" ))
+		(text "ARINC1_OK_i" (rect 21 75 91 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80)(line_width 1))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "ARINC1_DATA_i[31..0]" (rect 0 0 115 12)(font "Arial" ))
+		(text "ARINC1_DATA_i[31..0]" (rect 21 91 136 103)(font "Arial" ))
+		(line (pt 0 96)(pt 16 96)(line_width 3))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "ARINC1_DATA_VALID_i" (rect 0 0 121 12)(font "Arial" ))
+		(text "ARINC1_DATA_VALID_i" (rect 21 107 142 119)(font "Arial" ))
+		(line (pt 0 112)(pt 16 112)(line_width 1))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "ARINC2_TESTING_i" (rect 0 0 101 12)(font "Arial" ))
+		(text "ARINC2_TESTING_i" (rect 21 123 122 135)(font "Arial" ))
+		(line (pt 0 128)(pt 16 128)(line_width 1))
+	)
+	(port
+		(pt 0 144)
+		(input)
+		(text "ARINC2_OK_i" (rect 0 0 70 12)(font "Arial" ))
+		(text "ARINC2_OK_i" (rect 21 139 91 151)(font "Arial" ))
+		(line (pt 0 144)(pt 16 144)(line_width 1))
+	)
+	(port
+		(pt 0 160)
+		(input)
+		(text "ARINC2_DATA_i[31..0]" (rect 0 0 115 12)(font "Arial" ))
+		(text "ARINC2_DATA_i[31..0]" (rect 21 155 136 167)(font "Arial" ))
+		(line (pt 0 160)(pt 16 160)(line_width 3))
+	)
+	(port
+		(pt 0 176)
+		(input)
+		(text "ARINC2_DATA_VALID_i" (rect 0 0 121 12)(font "Arial" ))
+		(text "ARINC2_DATA_VALID_i" (rect 21 171 142 183)(font "Arial" ))
+		(line (pt 0 176)(pt 16 176)(line_width 1))
+	)
+	(port
+		(pt 272 32)
+		(output)
+		(text "ARINC_ERROR_o" (rect 0 0 93 12)(font "Arial" ))
+		(text "ARINC_ERROR_o" (rect 158 27 251 39)(font "Arial" ))
+		(line (pt 272 32)(pt 256 32)(line_width 1))
+	)
+	(port
+		(pt 272 48)
+		(output)
+		(text "IND_SCK_o" (rect 0 0 60 12)(font "Arial" ))
+		(text "IND_SCK_o" (rect 191 43 251 55)(font "Arial" ))
+		(line (pt 272 48)(pt 256 48)(line_width 1))
+	)
+	(port
+		(pt 272 64)
+		(output)
+		(text "IND_DATA_o" (rect 0 0 66 12)(font "Arial" ))
+		(text "IND_DATA_o" (rect 185 59 251 71)(font "Arial" ))
+		(line (pt 272 64)(pt 256 64)(line_width 1))
+	)
+	(parameter
+		"ARINC_ADDR1"
+		"10110000"
+		""
+		(type "PARAMETER_UNSIGNED_BIN")	)
+	(parameter
+		"ARINC_ADDR2"
+		"10110001"
+		""
+		(type "PARAMETER_UNSIGNED_BIN")	)
+	(parameter
+		"ARINC_ADDR3"
+		"10110010"
+		""
+		(type "PARAMETER_UNSIGNED_BIN")	)
+	(drawing
+		(rectangle (rect 16 16 256 208)(line_width 1))
+	)
+	(annotation_block (parameter)(rect 1296 360 1512 416))
+)
+(symbol
+	(rect 536 40 584 72)
+	(text "NOT" (rect 1 0 21 10)(font "Arial" (font_size 6)))
+	(text "reset_inv_inst" (rect 3 21 72 33)(font "Arial" ))
+	(port
+		(pt 0 16)
+		(input)
+		(text "IN" (rect 2 7 13 19)(font "Courier New" (bold))(invisible))
+		(text "IN" (rect 2 7 13 19)(font "Courier New" (bold))(invisible))
+		(line (pt 0 16)(pt 13 16)(line_width 1))
+	)
+	(port
+		(pt 48 16)
+		(output)
+		(text "OUT" (rect 32 7 49 19)(font "Courier New" (bold))(invisible))
+		(text "OUT" (rect 32 7 49 19)(font "Courier New" (bold))(invisible))
+		(line (pt 39 16)(pt 48 16)(line_width 1))
+	)
+	(drawing
+		(line (pt 13 25)(pt 13 7)(line_width 1))
+		(line (pt 13 7)(pt 31 16)(line_width 1))
+		(line (pt 13 25)(pt 31 16)(line_width 1))
+		(circle (rect 31 12 39 20)(line_width 1))
+	)
+)
+(connector
+	(pt 472 672)
+	(pt 576 672)
+)
+(connector
+	(pt 472 688)
+	(pt 576 688)
+)
+(connector
+	(pt 576 504)
+	(pt 472 504)
+)
+(connector
+	(pt 472 520)
+	(pt 576 520)
+)
+(connector
+	(pt 576 608)
+	(pt 560 608)
+)
+(connector
+	(pt 560 440)
+	(pt 576 440)
+)
+(connector
+	(pt 560 440)
+	(pt 560 608)
+)
+(connector
+	(pt 576 624)
+	(pt 496 624)
+)
+(connector
+	(pt 576 456)
+	(pt 496 456)
+)
+(connector
+	(pt 576 488)
+	(pt 496 488)
+)
+(connector
+	(pt 496 488)
+	(pt 496 624)
+)
+(connector
+	(pt 576 656)
+	(pt 496 656)
+)
+(connector
+	(pt 496 624)
+	(pt 496 656)
+)
+(connector
+	(pt 496 656)
+	(pt 496 752)
+)
+(connector
+	(pt 520 472)
+	(pt 576 472)
+)
+(connector
+	(pt 576 640)
+	(pt 520 640)
+)
+(connector
+	(pt 560 280)
+	(pt 560 384)
+)
+(connector
+	(pt 560 384)
+	(pt 560 440)
+)
+(connector
+	(pt 560 280)
+	(pt 608 280)
+)
+(connector
+	(pt 520 472)
+	(pt 520 640)
+)
+(connector
+	(pt 608 296)
+	(pt 496 296)
+)
+(connector
+	(pt 496 456)
+	(pt 496 488)
+)
+(connector
+	(pt 608 264)
+	(pt 496 264)
+)
+(connector
+	(pt 496 264)
+	(pt 496 296)
+)
+(connector
+	(pt 752 248)
+	(pt 824 248)
+)
+(connector
+	(pt 752 264)
+	(pt 824 264)
+)
+(connector
+	(pt 824 176)
+	(pt 520 176)
+)
+(connector
+	(pt 520 144)
+	(pt 520 176)
+)
+(connector
+	(pt 520 176)
+	(pt 520 472)
+)
+(connector
+	(pt 496 56)
+	(pt 536 56)
+)
+(connector
+	(text "Reset" (rect 594 40 623 52)(font "Arial" ))
+	(pt 584 56)
+	(pt 664 56)
+)
+(connector
+	(pt 496 296)
+	(pt 496 456)
+)
+(connector
+	(text "Reset" (rect 450 408 479 420)(font "Arial" ))
+	(pt 448 424)
+	(pt 576 424)
+)
+(connector
+	(text "Reset" (rect 450 576 479 588)(font "Arial" ))
+	(pt 448 592)
+	(pt 576 592)
+)
+(connector
+	(text "Reset" (rect 482 232 511 244)(font "Arial" ))
+	(pt 480 248)
+	(pt 608 248)
+)
+(connector
+	(text "Reset" (rect 970 432 999 444)(font "Arial" ))
+	(pt 960 448)
+	(pt 1024 448)
+)
+(connector
+	(text "Clock" (rect 530 368 558 380)(font "Arial" ))
+	(pt 464 384)
+	(pt 560 384)
+)
+(connector
+	(text "Clock" (rect 970 448 998 460)(font "Arial" ))
+	(pt 960 464)
+	(pt 1024 464)
+)
+(connector
+	(pt 1024 480)
+	(pt 904 480)
+)
+(connector
+	(pt 904 480)
+	(pt 904 424)
+)
+(connector
+	(pt 792 424)
+	(pt 904 424)
+)
+(connector
+	(pt 1024 496)
+	(pt 888 496)
+)
+(connector
+	(pt 888 496)
+	(pt 888 440)
+)
+(connector
+	(pt 792 440)
+	(pt 888 440)
+)
+(connector
+	(pt 1024 512)
+	(pt 872 512)
+	(bus)
+)
+(connector
+	(pt 872 512)
+	(pt 872 456)
+	(bus)
+)
+(connector
+	(pt 792 456)
+	(pt 872 456)
+	(bus)
+)
+(connector
+	(pt 1024 528)
+	(pt 856 528)
+)
+(connector
+	(pt 856 528)
+	(pt 856 472)
+)
+(connector
+	(pt 792 472)
+	(pt 856 472)
+)
+(connector
+	(pt 792 592)
+	(pt 856 592)
+)
+(connector
+	(pt 856 592)
+	(pt 856 544)
+)
+(connector
+	(pt 1024 544)
+	(pt 856 544)
+)
+(connector
+	(pt 792 608)
+	(pt 872 608)
+)
+(connector
+	(pt 872 608)
+	(pt 872 560)
+)
+(connector
+	(pt 1024 560)
+	(pt 872 560)
+)
+(connector
+	(pt 792 624)
+	(pt 888 624)
+	(bus)
+)
+(connector
+	(pt 888 624)
+	(pt 888 576)
+	(bus)
+)
+(connector
+	(pt 888 576)
+	(pt 1024 576)
+	(bus)
+)
+(connector
+	(pt 792 640)
+	(pt 904 640)
+)
+(connector
+	(pt 904 640)
+	(pt 904 592)
+)
+(connector
+	(pt 904 592)
+	(pt 1024 592)
+)
+(connector
+	(pt 1296 464)
+	(pt 1456 464)
+)
+(connector
+	(pt 1296 480)
+	(pt 1456 480)
+)
+(junction (pt 560 440))
+(junction (pt 496 624))
+(junction (pt 496 488))
+(junction (pt 496 656))
+(junction (pt 520 472))
+(junction (pt 560 384))
+(junction (pt 496 456))
+(junction (pt 496 296))
+(junction (pt 520 176))
